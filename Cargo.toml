@@ -11,7 +11,7 @@ scraper = "=0.29.0"
 serde = { version = "=1.0.230", features = ["derive"] }
 thiserror = "=2.0.24"
 toml = "=1.2.3"
-ureq = "=3.6.0"
+ureq = "=3.6.1"
 
 [dev-dependencies]
 insta = "=1.49.0"
